@@ -6,11 +6,7 @@ Study Notes of AWS EC2,S3 and RDS
 **Here's how to read it:**
 
 -Users hit the load balancer for app requests, and fetch images and videos straight from S3 (usually through a CDN), so your servers don't carry that load.
-
 -The load balancer only sends traffic to healthy EC2 servers.
-
 -Two availability zones mean one data center failing doesn't take you down.
-
 -The Auto Scaling group adds or removes EC2 servers as traffic changes.
-
 -S3 and the database sit outside the servers, so a crashed EC2 can be replaced without losing anything.
